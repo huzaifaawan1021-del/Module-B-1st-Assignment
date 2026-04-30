@@ -198,37 +198,37 @@
 
 
 // Question No# 08
-let Products = [
-  { Name: "Lenovo", Price: 50000 },
-  { Name: "Samsung", Price: 52000 },
-  { Name: "Oppo", Price: 26300 },
-  { Name: "iPhone", Price: 19999 }
-];
-let user_sel_mob = prompt("Enter the of mobile phone in which your are interested ? ").toLowerCase()
-let itemCheck = false;
+// let Products = [
+//   { Name: "Lenovo", Price: 50000 },
+//   { Name: "Samsung", Price: 52000 },
+//   { Name: "Oppo", Price: 26300 },
+//   { Name: "iPhone", Price: 19999 }
+// ];
+// let user_sel_mob = prompt("Enter the of mobile phone in which your are interested ? ").toLowerCase()
+// let itemCheck = false;
 
-for (let i = 0 ; i < Products.length; i++){
-if (Products[i].Name.toLowerCase() ==  user_sel_mob){
-        console.log(Products[i].Name.toLowerCase());
-        let price = Products[i].Price
-        alert(`The item you selected ${user_sel_mob} its price will be ${price}`)
-       let  array1 = Products[0].Name.toLowerCase();       
-        if (user_sel_mob == array1){
-                alert(`${user_sel_mob} is Our Top-Selling Brand!`)
-        }
-        if (price > 50000){
-                alert(`${user_sel_mob} is High-End Device!`)
-        } else if (price > 20000 && price < 50000){
-                alert(`${user_sel_mob} is Mid-Range Devive!`)
-        } else{
-                alert(`${user_sel_mob} is Budget-Device!`)
-        }
-        itemCheck = true
-} 
-}
-if (!itemCheck){
-        alert(`${user_sel_mob} Brand not available`)
-}
+// for (let i = 0 ; i < Products.length; i++){
+// if (Products[i].Name.toLowerCase() ==  user_sel_mob){
+//         console.log(Products[i].Name.toLowerCase());
+//         let price = Products[i].Price
+//         alert(`The item you selected ${user_sel_mob} its price will be ${price}`)
+//        let  array1 = Products[0].Name.toLowerCase();       
+//         if (user_sel_mob == array1){
+//                 alert(`${user_sel_mob} is Our Top-Selling Brand!`)
+//         }
+//         if (price > 50000){
+//                 alert(`${user_sel_mob} is High-End Device!`)
+//         } else if (price > 20000 && price < 50000){
+//                 alert(`${user_sel_mob} is Mid-Range Devive!`)
+//         } else{
+//                 alert(`${user_sel_mob} is Budget-Device!`)
+//         }
+//         itemCheck = true
+// } 
+// }
+// if (!itemCheck){
+//         alert(`${user_sel_mob} Brand not available`)
+// }
 
 // for (let i = 0; i < mob_arr.length; i++){
 //     console.log(mob_arr[i]);
